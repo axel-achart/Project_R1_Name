@@ -1,55 +1,57 @@
-## 🔍 Rapport d’analyse exploratoire - Dataset Iris (projet en trinôme)
+# 🔍 Exploratory Analysis Report – Iris Dataset (Team Project)
 
-Ce projet avait pour objectif de réaliser une analyse statistique et graphique du célèbre dataset `iris`, composé de 3 espèces de fleurs : **Setosa**, **Versicolor** et **Virginica**.
+## 📝 Project Overview
 
----
-
-### Répartition des rôles
-
-- Chaque membre du groupe s’est concentré sur **une espèce spécifique** :
-  - *Setosa*
-  - *Versicolor*
-  - *Virginica*
-  
-- Une phase finale de **fusion des analyses** a permis d’aboutir à une conclusion globale sur les patterns morphologiques permettant de distinguer les espèces.
+This collaboration aimed to perform an in-depth statistical and graphical analysis of the iconic `iris` dataset, which features three flower species: **Setosa**, **Versicolor**, and **Virginica**.
 
 ---
 
-### Choix méthodologiques
+## 👥 Team Roles
 
-- Utilisation de packages pour la manipulation des données et des bibliothèques Python pour les visualisations.
-- Focalisation initiale sur chaque espèce, avec :
-  - Calculs de **moyennes**, **médianes**, **écarts-types**
-  - Étude de la **distribution des variables** (histogrammes + courbes de densité)
-  - **Heatmap de corrélation** entre variables numériques
-  - **Analyse visuelle des patterns inter-espèces** (scatter plot, `ggpairs`)
+- Each team member focused on **one species**:
+  - Setosa
+  - Versicolor
+  - Virginica
 
----
-
-### Visualisations utilisées
-
-- **Histogrammes** par espèce pour analyser la forme des distributions.
-- **Courbes de densité** superposées pour comparer les variables.
-- **Matrice de corrélation (corrplot)** pour chaque espèce.
-- **Scatter plot** pour observer la séparabilité des espèces.
-- **`ggpairs`** : visualisation croisée des relations entre variables pour les 3 espèces.
+- The individual analyses were later **merged** into a global synthesis, highlighting morphological patterns that distinguish the species.
 
 ---
 
-### Principaux insights
+## ⚙️ Methodology
 
-- **Setosa** est **nettement séparée** des deux autres espèces : les pétales sont significativement plus petits.
-- **Versicolor** est intermédiaire, avec des **pétales moyennement longs** et une corrélation forte entre `Petal.Length` et `Petal.Width`.
-- **Virginica** a des valeurs de pétales **plus grandes** et parfois chevauchantes avec Versicolor.
-- Les **pétales** sont globalement plus discriminants que les sépales pour classifier les espèces.
-- La heatmap révèle des **corrélations structurelles stables** entre certaines variables pour chaque espèce (notamment Petal.Length et Petal.Width).
+- Leveraged Python data manipulation libraries and visualization tools.
+- Initial focus on each individual species, with:
+  - Calculation of **means**, **medians**, **standard deviations**
+  - Analysis of **variable distributions** (histograms, density curves)
+  - **Correlation heatmaps** for numeric features
+  - **Cross-species pattern analysis** (scatter plots, ggpairs-style matrix)
 
 ---
 
-### Conclusion
+## 📊 Visualizations
 
-Ce travail collaboratif a permis d’obtenir une **compréhension fine et comparative** des 3 espèces du dataset `iris`.  
-Les visualisations statistiques (ggplot2, corrplot, ggpairs) ont permis de :
-- Repérer les **variables discriminantes**
-- Mettre en lumière les **patterns morphologiques** propres à chaque espèce
-- Démontrer la pertinence d’un futur **modèle de classification supervisée**
+- **Histograms** per species to explore distribution shapes.
+- **Overlaid density curves** for side-by-side variable comparisons.
+- **Correlation matrices (heatmaps)** for each species.
+- **Scatter plots** to visualize species separability.
+- **ggpairs-like plots** showing multi-variable relationships across all species.
+
+---
+
+## 🔎 Key Insights
+
+- **Setosa** is **clearly separated** from the other species, with significantly smaller petals.
+- **Versicolor** has **intermediate petal sizes** and shows strong correlation between `Petal.Length` and `Petal.Width`.
+- **Virginica** displays **larger petal values**, sometimes overlapping with Versicolor.
+- **Petal features** are more discriminating for species classification than sepal measurements.
+- The heatmap reveals **stable structural correlations** (especially between Petal.Length and Petal.Width) within each species.
+
+---
+
+## 🧠 Conclusion
+
+This group analysis delivered a **detailed, comparative understanding** of all three iris species.  
+Statistical visualizations (histograms, heatmaps, ggpairs) highlighted:
+- The most **discriminant variables**
+- **Morphological patterns** unique to each species
+- The clear potential for building a **supervised classification model** in further work
